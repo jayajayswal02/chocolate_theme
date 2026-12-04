@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" fill="none">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="600" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2B160F"/>
+      <stop offset="100%" stop-color="#4A2618"/>
+    </linearGradient>
+    <radialGradient id="truf1" cx="0.35" cy="0.3" r="0.65">
+      <stop offset="0%" stop-color="#9A5B3A"/>
+      <stop offset="55%" stop-color="#4B2618"/>
+      <stop offset="100%" stop-color="#210E08"/>
+    </radialGradient>
+    <radialGradient id="truf2" cx="0.35" cy="0.3" r="0.65">
+      <stop offset="0%" stop-color="#E7B75B"/>
+      <stop offset="45%" stop-color="#8A5233"/>
+      <stop offset="100%" stop-color="#2B160F"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="450" fill="url(#bg2)"/>
+  <ellipse cx="300" cy="315" rx="185" ry="42" fill="#180A06" opacity="0.7"/>
+  <ellipse cx="300" cy="306" rx="170" ry="34" fill="#40251B" stroke="#E7B75B" stroke-opacity="0.45" stroke-width="2"/>
+  <circle cx="220" cy="250" r="56" fill="url(#truf1)"/>
+  <circle cx="378" cy="252" r="54" fill="url(#truf1)"/>
+  <circle cx="300" cy="210" r="64" fill="url(#truf2)"/>
+  <!-- Caramel drizzle lines -->
+  <path d="M250 185 Q285 170 325 192 T352 218" stroke="#FFF1D6" stroke-opacity="0.7" stroke-width="4" stroke-linecap="round"/>
+  <path d="M244 205 Q295 190 345 225" stroke="#E7B75B" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M180 232 Q220 218 258 242" stroke="#C58A4A" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M342 232 Q382 220 418 245" stroke="#E7B75B" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- Gold leaf flakes -->
+  <polygon points="295,165 307,160 303,173" fill="#FFF1D6"/>
+  <polygon points="325,180 335,177 331,189" fill="#E7B75B"/>
+  <circle cx="130" cy="120" r="3" fill="#E7B75B" opacity="0.7"/>
+  <circle cx="475" cy="135" r="4" fill="#FFF1D6" opacity="0.65"/>
+</svg>

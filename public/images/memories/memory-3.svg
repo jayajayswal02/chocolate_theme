@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" fill="none">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="0" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#351C13"/>
+      <stop offset="100%" stop-color="#1E0E09"/>
+    </linearGradient>
+    <linearGradient id="cup3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFF1D6"/>
+      <stop offset="100%" stop-color="#D7B28A"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="450" fill="url(#bg3)"/>
+  <ellipse cx="300" cy="336" rx="145" ry="26" fill="#C58A4A" opacity="0.25"/>
+  <ellipse cx="300" cy="326" rx="130" ry="22" fill="url(#cup3)"/>
+  <path d="M210 198 H390 L368 308 C362 325 335 332 300 332 C265 332 238 325 232 308 Z" fill="url(#cup3)"/>
+  <path d="M390 218 C425 218 428 272 375 278" stroke="#FFF1D6" stroke-width="11" stroke-linecap="round"/>
+  <ellipse cx="300" cy="198" rx="90" ry="22" fill="#4E2818"/>
+  <!-- Latte heart art -->
+  <path d="M300 208 C288 197 278 188 286 181 C293 176 300 183 300 188 C300 183 307 176 314 181 C322 188 312 197 300 208 Z" fill="#FFF1D6"/>
+  <!-- Steam ribbons -->
+  <path d="M262 158 Q250 130 268 102" stroke="#FFF1D6" stroke-opacity="0.45" stroke-width="4" stroke-linecap="round"/>
+  <path d="M302 152 Q316 122 296 90" stroke="#E7B75B" stroke-opacity="0.5" stroke-width="4" stroke-linecap="round"/>
+  <path d="M340 160 Q328 132 344 106" stroke="#FFF1D6" stroke-opacity="0.4" stroke-width="3.5" stroke-linecap="round"/>
+</svg>

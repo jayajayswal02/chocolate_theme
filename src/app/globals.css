@@ -1,26 +1,283 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --dark-chocolate: #2B160F;
+  --velvet-cocoa: #3A1D13;
+  --milk-chocolate: #6F3E27;
+  --caramel: #C58A4A;
+  --cream: #FFF1D6;
+  --golden: #E7B75B;
+  --cocoa-brown: #40251B;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-dark-chocolate: var(--dark-chocolate);
+  --color-velvet-cocoa: var(--velvet-cocoa);
+  --color-milk-chocolate: var(--milk-chocolate);
+  --color-caramel: var(--caramel);
+  --color-cream: var(--cream);
+  --color-golden: var(--golden);
+  --color-cocoa-brown: var(--cocoa-brown);
+  --font-display: var(--font-display);
+  --font-sans: var(--font-sans);
+  --font-script: var(--font-script);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
+  background-color: #FFF1D6;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans), system-ui, sans-serif;
+  background: radial-gradient(circle at 50% 0%, #FFF8EB 0%, #FFF1D6 45%, #F2D7AE 100%);
+  color: #2B160F;
+}
+
+/* Custom Chocolate & Gold Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #FFF1D6;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #C58A4A 0%, #6F3E27 55%, #2B160F 100%);
+  border-radius: 9999px;
+  border: 2px solid #FFF1D6;
+}
+
+/* Typography helpers */
+.font-display {
+  font-family: var(--font-display), Georgia, serif;
+}
+
+.font-script {
+  font-family: var(--font-script), cursive;
+}
+
+/* Luxury Metallic Gold Text Gradient (on dark chocolate surfaces) */
+.text-gold-gradient {
+  background: linear-gradient(
+    120deg,
+    #FFF1D6 0%,
+    #E7B75B 28%,
+    #C58A4A 52%,
+    #FFF1D6 74%,
+    #E7B75B 100%
+  );
+  background-size: 220% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: goldShimmer 6s linear infinite;
+}
+
+/* Rich Espresso-Caramel Gradient (on warm cream surfaces) */
+.text-chocolate-gradient {
+  background: linear-gradient(
+    120deg,
+    #2B160F 0%,
+    #6F3E27 42%,
+    #A3632B 68%,
+    #2B160F 100%
+  );
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Warm Caramel-Cocoa Glassmorphism */
+.chocolate-glass {
+  background: linear-gradient(
+    145deg,
+    rgba(111, 62, 39, 0.42) 0%,
+    rgba(64, 37, 27, 0.72) 52%,
+    rgba(43, 22, 15, 0.86) 100%
+  );
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(231, 183, 91, 0.28);
+  box-shadow:
+    0 24px 60px rgba(24, 10, 5, 0.45),
+    inset 0 1px 0 rgba(255, 241, 214, 0.16);
+}
+
+/* Keyframes for Chocolate Fountain, Candles, Drips & Floating */
+@keyframes goldShimmer {
+  0% {
+    background-position: 0% center;
+  }
+  100% {
+    background-position: 220% center;
+  }
+}
+
+@keyframes chocolateFlowVertical {
+  0% {
+    transform: translateY(-50%);
+  }
+  100% {
+    transform: translateY(0%);
+  }
+}
+
+@keyframes chocolateSheenSlide {
+  0% {
+    transform: translateY(-100%);
+    opacity: 0.2;
+  }
+  50% {
+    opacity: 0.75;
+  }
+  100% {
+    transform: translateY(120%);
+    opacity: 0.2;
+  }
+}
+
+@keyframes dropletFall {
+  0% {
+    transform: translateY(0) scaleY(0.9);
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.95;
+  }
+  85% {
+    transform: translateY(58px) scaleY(1.22);
+    opacity: 0.9;
+  }
+  100% {
+    transform: translateY(68px) scale(1.4, 0.4);
+    opacity: 0;
+  }
+}
+
+@keyframes poolRipple {
+  0% {
+    transform: scale(0.86);
+    opacity: 0.65;
+  }
+  70% {
+    transform: scale(1.06);
+    opacity: 0.2;
+  }
+  100% {
+    transform: scale(1.12);
+    opacity: 0;
+  }
+}
+
+@keyframes steamRise {
+  0% {
+    transform: translateY(10px) translateX(0) scale(0.85);
+    opacity: 0;
+  }
+  30% {
+    opacity: 0.35;
+  }
+  70% {
+    transform: translateY(-28px) translateX(6px) scale(1.12);
+    opacity: 0.2;
+  }
+  100% {
+    transform: translateY(-52px) translateX(-4px) scale(1.25);
+    opacity: 0;
+  }
+}
+
+@keyframes candleFlicker {
+  0%,
+  100% {
+    transform: scaleY(1) scaleX(1) rotate(-1deg);
+  }
+  25% {
+    transform: scaleY(1.08) scaleX(0.94) rotate(1.5deg);
+  }
+  50% {
+    transform: scaleY(0.95) scaleX(1.04) rotate(-2deg);
+  }
+  75% {
+    transform: scaleY(1.06) scaleX(0.96) rotate(1deg);
+  }
+}
+
+@keyframes floatSlow {
+  0%,
+  100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-12px) rotate(2.5deg);
+  }
+}
+
+@keyframes dripPulse {
+  0%,
+  100% {
+    transform: scaleY(1);
+  }
+  50% {
+    transform: scaleY(1.14);
+  }
+}
+
+.animate-choco-flow {
+  animation: chocolateFlowVertical 2.4s linear infinite;
+}
+
+.animate-choco-flow-slow {
+  animation: chocolateFlowVertical 3.6s linear infinite;
+}
+
+.animate-choco-sheen {
+  animation: chocolateSheenSlide 3.2s ease-in-out infinite;
+}
+
+.animate-droplet {
+  animation: dropletFall 1.9s cubic-bezier(0.45, 0.05, 0.75, 0.95) infinite;
+}
+
+.animate-pool-ripple {
+  animation: poolRipple 2.8s ease-out infinite;
+}
+
+.animate-steam {
+  animation: steamRise 4.2s ease-in-out infinite;
+}
+
+.animate-candle-flame {
+  transform-origin: center bottom;
+  animation: candleFlicker 1.3s ease-in-out infinite;
+}
+
+.animate-float-slow {
+  animation: floatSlow 5.5s ease-in-out infinite;
+}
+
+.animate-drip-pulse {
+  transform-origin: top center;
+  animation: dripPulse 3.8s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .text-gold-gradient,
+  .animate-choco-flow,
+  .animate-choco-flow-slow,
+  .animate-choco-sheen,
+  .animate-droplet,
+  .animate-pool-ripple,
+  .animate-steam,
+  .animate-candle-flame,
+  .animate-float-slow,
+  .animate-drip-pulse {
+    animation: none !important;
+  }
 }

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" fill="none">
+  <defs>
+    <linearGradient id="bg6" x1="0" y1="0" x2="600" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#381D14"/>
+      <stop offset="100%" stop-color="#1E0E08"/>
+    </linearGradient>
+    <linearGradient id="ribbon6" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFF1D6"/>
+      <stop offset="45%" stop-color="#E7B75B"/>
+      <stop offset="100%" stop-color="#C58A4A"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="450" fill="url(#bg6)"/>
+  <rect x="200" y="175" width="200" height="165" rx="16" fill="#593020" stroke="#C58A4A" stroke-opacity="0.4"/>
+  <rect x="188" y="148" width="224" height="42" rx="10" fill="#6F3E27" stroke="#E7B75B" stroke-opacity="0.5"/>
+  <rect x="284" y="148" width="32" height="192" fill="url(#ribbon6)"/>
+  <rect x="200" y="246" width="200" height="24" fill="url(#ribbon6)"/>
+  <path d="M300 148 C275 110 232 114 238 140 C244 162 282 154 300 148 Z" fill="url(#ribbon6)"/>
+  <path d="M300 148 C325 110 368 114 362 140 C356 162 318 154 300 148 Z" fill="url(#ribbon6)"/>
+  <circle cx="300" cy="148" r="11" fill="#FFF1D6"/>
+  <circle cx="160" cy="120" r="4" fill="#E7B75B"/>
+  <circle cx="445" cy="115" r="3.5" fill="#FFF1D6"/>
+</svg>

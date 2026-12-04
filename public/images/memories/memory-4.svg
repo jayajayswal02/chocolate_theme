@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" fill="none">
+  <defs>
+    <linearGradient id="bg4" x1="0" y1="0" x2="600" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#40251B"/>
+      <stop offset="100%" stop-color="#23110B"/>
+    </linearGradient>
+    <radialGradient id="berry" cx="0.38" cy="0.3" r="0.7">
+      <stop offset="0%" stop-color="#FF5A67"/>
+      <stop offset="55%" stop-color="#B91C2C"/>
+      <stop offset="100%" stop-color="#6B0C16"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="450" fill="url(#bg4)"/>
+  <circle cx="300" cy="230" r="165" fill="#E7B75B" opacity="0.09"/>
+  <!-- Strawberry 1 -->
+  <path d="M235 160 C195 160 185 215 208 265 C224 300 245 318 258 318 C272 318 292 296 306 262 C325 215 312 160 272 160 Z" fill="url(#berry)"/>
+  <!-- Melted chocolate dip on bottom half -->
+  <path d="M196 232 Q216 250 236 235 Q255 262 276 238 Q292 252 311 232 C305 270 280 318 258 318 C236 318 206 276 196 232 Z" fill="#2B160F"/>
+  <path d="M212 246 Q240 272 288 250" stroke="#E7B75B" stroke-opacity="0.55" stroke-width="3" stroke-linecap="round"/>
+  <!-- Leaf crown -->
+  <path d="M232 160 L254 140 L276 160 L254 168 Z" fill="#4D7C3F"/>
+  <!-- Strawberry 2 -->
+  <path d="M350 182 C318 182 310 230 330 274 C344 305 362 320 374 320 C386 320 404 302 416 272 C432 230 422 182 388 182 Z" fill="url(#berry)"/>
+  <path d="M322 250 Q345 272 370 250 Q392 270 417 248 C411 282 390 320 374 320 C356 320 330 284 322 250 Z" fill="#3B1D12"/>
+  <path d="M350 182 L370 162 L390 182 L370 190 Z" fill="#5A8F49"/>
+  <circle cx="170" cy="140" r="4" fill="#FFF1D6" opacity="0.7"/>
+  <circle cx="445" cy="145" r="5" fill="#E7B75B" opacity="0.75"/>
+</svg>
